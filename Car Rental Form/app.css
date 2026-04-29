@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: white;
+}
+
+main {
+  width: 405px;
+}
+
+h1 {
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: rgb(2, 66, 92);
+}
+
+.container {
+  background-color: #ffffff;
+  padding-right: 700px;
+  padding-left: 15px;
+  padding: 15px;
+  border: 1px solid black;
+  border-radius: 5px;
+  font-weight: 700;
+}
+
+.first-last {
+  display: flex;
+  column-gap: 15px;
+  margin-bottom: 15px;
+}
+
+.input-1 {
+  padding: 5px 5px;
+}
+
+.input-2 {
+  padding: 5px 5px;
+}
+
+.email-phone {
+  display: flex;
+  column-gap: 15px;
+}
+
+.input-3 {
+  padding: 5px 5px;
+}
+
+.input-4 {
+  padding: 5px 5px;
+}
+
+.home {
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+.input-5 {
+  width: 372px;
+  padding: 5px 5px;
+}
+
+.label {
+  display: flex;
+}
+
+.Start-and-end-date {
+  display: flex;
+  column-gap: 15px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.input-6 {
+  padding: 5px 5px;
+  width: 180px;
+}
+
+.input-7 {
+  padding: 5px 5px;
+  width: 180px;
+}
+
+.radio-1 {
+  display: flex;
+}
+
+.terms-and-conditions p a {
+  color: rgb(132, 8, 130);
+}
+
+.checkbox {
+  display: flex;
+  column-gap: 5px;
+  margin-bottom: 15px;
+}
+
+.reset-submit {
+  display: flex;
+  column-gap: 10px;
+  margin-bottom: 15px;
+}
+
+.reset {
+  background-color: #f44336;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.book {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+footer {
+  margin-top: 60px;
+  text-align: center;
+  font-size: x-small;
+}

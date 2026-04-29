@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Car Rental Form</title>
+    <link rel="stylesheet" href="app.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Car Rental Form</h1>
+
+      <div class="container">
+        <div class="first-last">
+          <label for="name">
+            <p>First Name</p>
+            <input type="text" class="input-1" />
+          </label>
+
+          <label for="name">
+            <p>Last Name</p>
+            <input type="text" class="input-2" />
+          </label>
+        </div>
+
+        <div class="email-phone">
+          <label for="">
+            <p>Email Address</p>
+            <input type="text" class="input-3" />
+          </label>
+
+          <label for="">
+            <p>Phone Number</p>
+            <input type="text" class="input-4" />
+          </label>
+        </div>
+
+        <div class="home">
+          <label for="">
+            <p>Home Address</p>
+            <input type="text" class="input-5" />
+          </label>
+        </div>
+
+        <div class="cars-options">
+          <p>Select Your Car</p>
+          <div class="label">
+            <input
+              type="radio"
+              name="Select Your Car"
+              id="BMW E46"
+              class="radio-1"
+            />
+            <label for="BMW E46" class="radio-1">BMW E46</label>
+
+            <input
+              type="radio"
+              name="Select Your Car"
+              id="Benz Compressor"
+              class="radio-2"
+            />
+            <label for="Benz Compressor" class="radio-2">Benz Compressor</label>
+
+            <input
+              type="radio"
+              name="Select Your Car"
+              id="Toyota Corolla"
+              class="radio-3"
+            />
+            <label for="Toyota Corolla" class="radio-3">Toyota Corolla</label>
+          </div>
+        </div>
+
+        <section class="Start-and-end-date">
+          <div>
+            <label for="Date">
+              <p>Start Date</p>
+              <input type="date" id="date" class="input-6" />
+            </label>
+          </div>
+          <div>
+            <label for="Date">
+              <p>End Date</p>
+              <input type="date" id="date" class="input-7" />
+            </label>
+          </div>
+        </section>
+
+        <div class="terms-and-conditions">
+          <label for="terms" class="checkbox">
+            <input type="checkbox" id="terms" />
+            <p>I agree to the <a href="#">terms and conditions</a></p>
+          </label>
+        </div>
+
+        <div class="reset-submit">
+          <button type="reset" class="reset">reset</button>
+          <button type="submit" class="book">Book Now</button>
+        </div>
+      </div>
+
+      <footer>
+        <div>
+          <p>
+            &copy;JCC - CS Prep Bridge to Computer Science - 2025. All rights
+            reserved.
+          </p>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>
